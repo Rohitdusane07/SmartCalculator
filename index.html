@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>Smart Calculator</header>
+
+<div class="main">
+
+  <!-- LEFT -->
+  <div class="calculator">
+
+    <!-- Display -->
+    <div class="display">
+      <input type="text" id="expression" placeholder="Enter expression">
+      <div id="result">0</div>
+    </div>
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <button class="tab active" onclick="switchTab('basic')">Algebra</button>
+      <button class="tab" onclick="switchTab('trig')">Trigonometry</button>
+    </div>
+
+    <!-- Buttons -->
+    <div class="buttons" id="buttons"></div>
+
+  </div>
+
+  <!-- RIGHT PANEL -->
+  <div class="side-panel">
+    <h3>History</h3>
+    <ul id="history"></ul>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
