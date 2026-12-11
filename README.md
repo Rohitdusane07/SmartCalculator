@@ -29,4 +29,6 @@ It supports both algebraic and trigonometric calculations with a clean dark UI a
 
 ---
 
-- Supports multiplication (*)   
+- Supports multiplication (*)
+
+- - Supports division (/)   
