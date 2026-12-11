@@ -28,3 +28,5 @@ It supports both algebraic and trigonometric calculations with a clean dark UI a
 - JavaScript  
 
 ---
+
+- Supports multiplication (*)   
